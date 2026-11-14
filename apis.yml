@@ -81,7 +81,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 maintainers:
 - FN: Kin Lane
@@ -3555,6 +3555,8 @@ common:
 - type: Protobuf
   name: Protobuf harvest record
   url: grpc/avaya-protobuf.yml
+- type: Attestations
+  url: compliance/avaya-compliance.yml
 x-enrichment:
   date: '2026-09-17'
   status: enriched
